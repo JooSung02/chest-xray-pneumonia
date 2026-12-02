@@ -2,6 +2,8 @@
 
 흉부 X-ray 이미지로 정상(NORMAL) / 폐렴(PNEUMONIA) 이진 분류
 
+수업에서 이론으로만 배운 CNN을 직접 다뤄 보려고 시작한 학습용 프로젝트. AI의 도움을 받아 단계별로 공부하면서 진행함.
+
 - 데이터셋: [Kaggle - Chest X-Ray Images (Pneumonia)](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia)
 - 환경: Google Colab (T4 GPU)
 - 사용 기술: Python, PyTorch, torchvision, scikit-learn
